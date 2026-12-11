@@ -1,3 +1,5 @@
+![Fruit Classification Transfer Learning](assets/banner.png)
+
 # Fruit Image Classification — Transfer Learning (MobileNetV2)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -50,6 +52,16 @@ pip install -r requirements.txt
 
 jupyter notebook notebooks/fruit_transfer_learning.ipynb
 ```
+
+---
+
+## Training & Evaluation Visuals
+
+### Accuracy & Loss Curves
+![Training Curves](assets/training_curves.png)
+
+### Holdout Confusion Matrix
+![Confusion Matrix](assets/confusion_matrix.png)
 
 ---
 
